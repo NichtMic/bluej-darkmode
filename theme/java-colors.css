@@ -1,0 +1,69 @@
+/* Breeze Dark overrides for the installed BlueJ stylesheet. */
+
+.token-keyword1 {
+    -fx-fill: #c7a6ff;
+}
+
+.token-keyword2 {
+    -fx-fill: #ffab82;
+}
+
+.token-keyword3 {
+    -fx-fill: #81cfff;
+}
+
+.token-comment-normal {
+    -fx-fill: #a3b8c5;
+}
+
+.token-comment-javadoc {
+    -fx-fill: #93d1e4;
+}
+
+.token-comment-special {
+    -fx-fill: #f3a5cf;
+}
+
+.token-primitive {
+    -fx-fill: #74e3d4;
+}
+
+.token-string-literal {
+    -fx-fill: #b2e593;
+}
+
+.token-label {
+    -fx-fill: #ffd27c;
+}
+
+.token-invalid {
+    -fx-fill: #ff8894;
+}
+
+.token-default {
+    -fx-fill: #eff0f1;
+}
+
+.scope-colors {
+    -bj-background-color: #1b1e20;
+    -bj-class-color: #20312f;
+    -bj-class-outer-color: #416659;
+    -bj-class-inner-color: #29443a;
+    -bj-method-color: #343027;
+    -bj-method-outer-color: #756443;
+    -bj-selection-color: #243348;
+    -bj-selection-outer-color: #446587;
+    -bj-iteration-color: #352a40;
+    -bj-iteration-outer-color: #765689;
+    -bj-breakpoint-overlay-color: rgba(200, 20, 20, 0.38);
+    -bj-step-overlay-color: rgba(20, 140, 20, 0.38);
+}
+
+.moe-editor-pane {
+    -fx-background-color: #1b1e20;
+}
+
+#
+.token-char-literal {
+    -fx-fill: #ffd27c;
+}
