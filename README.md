@@ -1,17 +1,21 @@
 # BlueJ Breeze Dark
 
-Dunkles Theme im Stil von KDE Breeze für BlueJ als Flatpak (org.bluej.BlueJ). Getestete Basis der lokalen Einrichtung: BlueJ 6.0.0 unter Fedora KDE.
+A KDE Breeze-inspired dark theme for the BlueJ Flatpak (`org.bluej.BlueJ`). Tested with BlueJ 6.0.0 on Fedora KDE.
 
-![Vorschau](Vorschau.png)
+![BlueJ editor, class diagram, terminal, and debugger in dark mode](preview.png)
 
-## Start mit Theme
+## Run BlueJ with the theme
 
-Kopiere den Ordner `theme` als `~/.var/app/org.bluej.BlueJ/.bluej/breeze`. Sichere einen bereits vorhandenen Ordner vor dem Kopieren. Starte BlueJ mit:
+1. Close BlueJ.
+2. Copy the `theme` directory to `~/.var/app/org.bluej.BlueJ/.bluej/breeze`. Back up any existing `breeze` directory first.
+3. Launch BlueJ with the themed starter:
 
-```sh
-flatpak run --command=sh org.bluej.BlueJ "$HOME/.bluej/breeze/start.sh"
-```
+   ```sh
+   flatpak run --command=sh org.bluej.BlueJ "$HOME/.bluej/breeze/start.sh"
+   ```
 
-Der Starter kombiniert die installierten Stylesheets mit den Ergänzungen im Theme. Bereits vorhandene lokale Java-Farben haben bei BlueJ Vorrang. Die Dateien in der Flatpak-Installation bleiben unverändert.
+The starter applies the theme to copies of BlueJ's installed stylesheets. If you have a personal `java-colors.css`, BlueJ loads it last, so it can override the theme's syntax colors.
 
-Der normale Anwendungsstarter ohne diese Anpassung verwendet die Standard-Stylesheets des Flatpaks. Falls ein eigener KDE-Starter eingerichtet wurde, entferne dessen Anpassung zum Rückbau.
+## Switch back
+
+Close BlueJ and launch it normally from the application menu. If you configured the menu entry to use the themed starter, restore its original launch command.
