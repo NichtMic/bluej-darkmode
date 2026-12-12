@@ -33,3 +33,11 @@
 .tabbed-editor > .tab-header-area .moe-tab:selected { -fx-background-color:#31363b !important; }
 .prefmgr-titled .title,.prefmgr-titled .title:hover { -fx-background-color:#335675; }
 .tabbed-editor > .tab-header-area > .tab-header-background { -fx-background-color:#202427; }
+
+/* BlueJ 6.0 draws terminal scope backgrounds as BackgroundItem regions. */
+.terminal-output .text-line > BackgroundItem,
+.terminal-error .text-line > BackgroundItem {
+    -fx-background-color: #536673, #252b30;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 4, 3;
+}

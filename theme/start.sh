@@ -15,5 +15,7 @@ for f in "$src"/stylesheets/*.css; do
  cat dark.inc; } > "lib/stylesheets/$n.$$"
  mv "lib/stylesheets/$n.$$" "lib/stylesheets/$n"
 done
+# JavaFX uses GTK for native file and directory choosers.
+export GTK_THEME=Adwaita:dark
 export LD_LIBRARY_PATH=/app/jre/lib
 exec java -Dhttps.protocols=TLSv1.2 -Dawt.useSystemAAFontSettings=on -cp "/app/bluej/lib/boot.jar:/app/javafx/lib/*:$PWD" bluej.Boot -javafxpath= "$@"
